@@ -36,10 +36,10 @@ Step 2: Install CLI on your computer
 </h3>
 
 ```bash
-npm install -g happy
+npm install -g happy-coder
 ```
 
-> Migrated from the `happy-coder` package. Thanks to [@franciscop](https://github.com/franciscop) for donating the `happy` package name!
+> If you previously installed the old `happy` package, run `npm uninstall -g happy && hash -r` first, then install `happy-coder`.
 
 <h3 align="center">
 Step 3: Start using `happy` instead of `claude` or `codex`
